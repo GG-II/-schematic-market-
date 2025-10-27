@@ -1,0 +1,27 @@
+{
+  "commands.schematicmarket.balance.success": "§e§l💰 Your bank balance: §f§l%s %s",
+  "commands.schematicmarket.balance.player_only": "This command can only be executed by a player",
+
+  "commands.schematicmarket.deposit.success": "§a✓ Deposited §f%s§a %s. New balance: §f%s",
+  "commands.schematicmarket.deposit.no_items": "§c✗ You don't have enough %s in your inventory",
+  "commands.schematicmarket.deposit.invalid_amount": "§c✗ Amount must be greater than 0",
+  "commands.schematicmarket.deposit.max_reached": "§c✗ Cannot deposit. Maximum balance is %s",
+
+  "commands.schematicmarket.withdraw.success": "§a✓ Withdrew §f%s§a %s. New balance: §f%s",
+  "commands.schematicmarket.withdraw.insufficient_balance": "§c✗ Insufficient balance. Your balance: §f%s",
+  "commands.schematicmarket.withdraw.invalid_amount": "§c✗ Amount must be greater than 0",
+  "commands.schematicmarket.withdraw.inventory_full": "§c✗ Your inventory is full",
+
+  "commands.schematicmarket.pay.success": "§a✓ Paid §f%s§a %s to §f%s",
+  "commands.schematicmarket.pay.received": "§a✓ You received §f%s§a %s from §f%s",
+  "commands.schematicmarket.pay.insufficient_balance": "§c✗ Insufficient balance. Your balance: §f%s",
+  "commands.schematicmarket.pay.invalid_amount": "§c✗ Amount must be greater than 0",
+  "commands.schematicmarket.pay.self_payment": "§c✗ You cannot pay yourself",
+  "commands.schematicmarket.pay.player_not_found": "§c✗ Player not found",
+
+  "commands.schematicmarket.admin.gift.success": "§a✓ Gifted §f%s§a %s to §f%s",
+  "commands.schematicmarket.admin.take.success": "§a✓ Took §f%s§a %s from §f%s",
+  "commands.schematicmarket.admin.balance_set.success": "§a✓ Set balance of §f%s§a to §f%s§a %s",
+  "commands.schematicmarket.admin.balance.other": "§e💰 Balance of §f%s§e: §f%s %s",
+  "commands.schematicmarket.admin.no_permission": "§c✗ You don't have permission to use this command"
+}

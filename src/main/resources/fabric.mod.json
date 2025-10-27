@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "schematicmarket",
+	"version": "${version}",
+	"name": "Schematic Market",
+	"description": "Economy system and building marketplace for Minecraft",
+	"authors": [
+		"AB Fann"
+	],
+	"contact": {
+		"homepage": "https://github.com/tuusuario/schematicmarket",
+		"sources": "https://github.com/tuusuario/schematicmarket"
+	},
+	"license": "MIT",
+	"icon": "assets/schematicmarket/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.abfann.schematicmarket.SchematicMarket"
+		],
+		"client": [
+			"com.abfann.schematicmarket.SchematicMarketClient"
+		],
+		"fabric-datagen": [
+			"com.abfann.schematicmarket.SchematicMarketDataGenerator"
+		]
+	},
+	"mixins": [
+		"schematicmarket.mixins.json",
+		{
+			"config": "schematicmarket.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
